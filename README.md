@@ -43,5 +43,5 @@ CS undergrad , specializing in AI/ML. Building AI systems, full-stack apps, and 
 </div>
 
 <div align="center">
-<img src="https://i.pinimg.com/736x/3e/7f/00/3e7f00d947fa6cf9eadbb03bbf859bac.jpg" height = "30%" width="100%";">
+<img src="https://i.pinimg.com/1200x/a9/c4/fe/a9c4fe20a5afcfe1cd664508a6480628.jpg" height = "30%" width="100%";">
 </div>
